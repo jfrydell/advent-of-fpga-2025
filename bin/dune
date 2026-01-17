@@ -1,0 +1,11 @@
+(executable
+ (public_name advent-of-fpga-2025)
+ (name main)
+ (libraries
+  core
+  core_unix
+  hardcaml
+  hardcaml_waveterm
+  advent_of_fpga_2025)
+ (preprocess
+  (pps ppx_jane ppx_hardcaml)))
